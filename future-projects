@@ -1,1 +1,79 @@
+● Implementing Configuration Management using Terraform 
+o Deploying three tier web application in Azure with Terraform 
+o Deploying Terraform infrastructure using Azure DevOps 
+o Deploying Terraform ​ infrastructure​ in Azure using Jenkins 
 
+● Automating infrastructure deployments in the Cloud with Terraform and Azure Pipelines 
+o Developing Terraform Code for the infrastructure 
+o Building application using Azure Pipeline 
+o Deploying Azure resources using Terraform (IaC) in Azure CD pipeline 
+
+● Automating Infrastructure Deployments in the Cloud with Ansible and Azure Pipelines 
+o Creating Azure service principal 
+o Configuring and Defining Ansible on Linux VM 
+o Creating Azure Connections on Azure DevOps 
+
+● Implementing CI/CD pipelines for deploying Azure Web Apps  
+o Deploying Azure Infrastructure using Terraform and Azure Pipeline 
+o Using multiple deployment slots for development, staging and production environment 
+o Monitoring health check of the web application via Azure Log Analytics 
+
+● Designing infrastructure for deploying three-tier application in multiple Azure Region 
+o Implementing Azure Traffic Manager to minimize the application latency 
+o Makings sure Azure resources are highly available and fault tolerant using various Azure offerings 
+
+● Implementing CI/CD pipeline for Microservice application on Azure Kubernetes Cluster 
+o Configuring build and release pipeline within Azure DevOps 
+o Building infrastructure and deploying application with Azure Pipelines
+
+Implementing CI/CD Pipeline with Azure DevOps for the following Stack 
+o Kubernetes 
+o Node.JS Application 
+o Java Application 
+o .NET Core App 
+o Web App & SQL Server Database 
+
+
+Created a build server for Continuous Integration (CI) on GCP 
+o Introducedandpresenteda virtual application server tohost Jenkins serverusingGCPVirtual              
+Instance. In that single-node setup, both the Jenkins server and agent run on the same instance. 
+o Efficaciously installed Jenkins on instances 
+o ConfiguredtheJenkinswithbuildservers inordertospinupadditional instancesasbuildservers,                
+based on resource consumption.  
+
+
+● Migrated a GIT repository from GitHub into GCP Repository 
+o MigratedabigprojecttotheGCPrepository.Astheprojectwastoobig,themigrationprocesshas                  
+been done incrementally with a python script. 
+
+
+● Hosted a static website in AWS (Using AWS S3, Route53 & CloudFront) 
+o Installed, arranged and configured a static website using Amazon S3. Amazon S3  
+o Connected thedomainnamewiththatwebsiteusingAmazonRoute53. AmazonRoute53 for               
+describing Domain Name System (DNS) where to find that website. 
+
+
+● Break a Monolith Application into Microservices 
+o Containerize the application 
+o Deploying the application into ECS cluster 
+o Breakingtheapplicationintoseveral interconnectedservicesandpusheachservice'simagetoan              
+Amazon ECR repository 
+o Deployingtheapplicationasasetof interconnectedservicesbehindanApplicationLoadBalancer              
+(ALB) 
+
+
+● Deploy a Kubernetes Application in Google Kubernetes Engine 
+o LaunchingaPythonwebapplicationenvironmentusingGCPAppService.AppServiceprovisionsand              
+managestheunderlyinginfrastructuresuchasGCPinstancesandstackcomponentssuchasOS,web               
+server, language/framework) 
+o Deploy the web application using App Engine 
+
+
+● Migrating database from Oracle to Amazon Redshift 
+o Converted thedatawarehouse schemaand code fromanOracledatawarehouse runningon              
+AmazonRelationalDatabaseService(AmazonRDS)usingtheAWSSchemaConversionTool (AWS             
+SCT). 
+o Migrated data fromtheOracledatawarehouse toAmazonRedshift using theAWSDatabase              
+Migration Service (AWS DMS). 
+o Performedpost-migrationactivities suchas runningSQLqueries tovalidateobject types,object             
+count, and number of rows for each table between source and target data warehouses. 
